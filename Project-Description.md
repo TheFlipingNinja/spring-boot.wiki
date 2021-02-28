@@ -1,4 +1,4 @@
-# how alive is the project?
+# How alive is the project?
 This project is pretty popular, is being watcher by 3.4k people, has 53.7k stars on github and has around 33k forks.
 
 # How Important is it and what is it good for?
