@@ -1,6 +1,8 @@
 # How alive is the project?
 This project is pretty popular, is being watcher by 3.4k people, has 53.7k stars on github and has around 33k forks.
 
+![Contributions](https://discord.com/channels/765219191245504562/765241777673994240/815670526386110474)
+
 # How Important is it and what is it good for?
 THis project in today's day and age is important because it's one of the most used frameworks for building web applications, be it apis or websites in JAVA.
 
