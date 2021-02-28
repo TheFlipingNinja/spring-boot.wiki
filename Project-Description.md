@@ -12,5 +12,5 @@ In it's core it's using primarilly JAVA, it's web based, and since this is an ex
 # Is the project in a development phase or maintenance/evolution phase?
 This project is in an evolution phase.
 
-# are there many issues to fix?
+# Are there many issues to fix?
 At the time of writing this repo has 482 issues to be or being resolved.
